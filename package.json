@@ -1,0 +1,43 @@
+{
+  "name": "minecraft-materials-flattener",
+  "version": "1.0.0",
+  "description": "Static Minecraft raw-material planner for GitHub Pages.",
+  "scripts": {
+    "prepare:static-data": "npm run sync:sample-input && npm run generate:sample-data",
+    "sync:sample-input": "tsx scripts/sync-sample-input.ts",
+    "generate:version": "tsx scripts/generate-version-data.ts",
+    "generate:sample-data": "tsx scripts/generate-version-data.ts --version 1.21.11 --output public/data/versions/1.21.11",
+    "dev": "vite",
+    "build": "vite build",
+    "build:pages": "npm run prepare:static-data && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "minecraft",
+    "planner",
+    "vite",
+    "react",
+    "github-pages"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "minecraft-data": "^3.105.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "jsdom": "^29.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.0",
+    "vitest": "^4.1.0"
+  }
+}

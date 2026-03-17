@@ -1,0 +1,8 @@
+{
+  "version": "1.21.11",
+  "sources": {
+    "clientJar": ".cache/inspect/client-1.21.11.jar",
+    "serverJar": ".cache/minecraft/1.21.11/server-inner-1.21.11.jar",
+    "stackSizes": "minecraft-data npm package"
+  }
+}

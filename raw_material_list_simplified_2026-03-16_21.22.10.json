@@ -1,0 +1,1825 @@
+[
+  {
+    "RawItem": "minecraft:blackstone",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:blackstone",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:rooted_dirt",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:rooted_dirt",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:diorite",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:diorite",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:pumpkin",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:pumpkin",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:melon",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:melon",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:cyan_stained_glass",
+    "TotalEstimate": 10,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:cyan_stained_glass",
+        "ResultTotal": 10
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:cobbled_deepslate",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:cobbled_deepslate",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:heavy_weighted_pressure_plate",
+    "TotalEstimate": 3,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:heavy_weighted_pressure_plate",
+        "ResultTotal": 3
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:carved_pumpkin",
+    "TotalEstimate": 7,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:carved_pumpkin",
+        "ResultTotal": 7
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:magma_block",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:magma_block",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:dark_oak_log",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:dark_oak_log",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:cobweb",
+    "TotalEstimate": 2,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:cobweb",
+        "ResultTotal": 2
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:mud",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:mud",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:snow_block",
+    "TotalEstimate": 13,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:snow_block",
+        "ResultTotal": 13
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:coal_ore",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:coal_ore",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:spruce_planks",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:spruce_planks",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:shulker_box",
+    "TotalEstimate": 217,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:shulker_box",
+        "ResultTotal": 217
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:warped_trapdoor",
+    "TotalEstimate": 3,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:warped_trapdoor",
+        "ResultTotal": 3
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:red_stained_glass",
+    "TotalEstimate": 262,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:red_stained_glass",
+        "ResultTotal": 262
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:spruce_log",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:spruce_log",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:dropper",
+    "TotalEstimate": 1226,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:dropper",
+        "ResultTotal": 1226
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:pearlescent_froglight",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:pearlescent_froglight",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:note_block",
+    "TotalEstimate": 1102,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:note_block",
+        "ResultTotal": 1102
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:blue_ice",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:blue_ice",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:purple_wool",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:purple_wool",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:redstone_block",
+    "TotalEstimate": 449,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:redstone",
+        "ResultTotal": 1001
+      },
+      {
+        "ResultItem": "minecraft:redstone_block",
+        "ResultTotal": 338
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:soul_soil",
+    "TotalEstimate": 550,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:soul_soil",
+        "ResultTotal": 550
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:acacia_planks",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:acacia_planks",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:birch_planks",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:birch_planks",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:mangrove_planks",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:mangrove_planks",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:cake",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:cake",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:glow_lichen",
+    "TotalEstimate": 67,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:glow_lichen",
+        "ResultTotal": 67
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:slime_block",
+    "TotalEstimate": 23,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:slime_block",
+        "ResultTotal": 23
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:warped_stem",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:warped_stem",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:mycelium",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:mycelium",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:podzol",
+    "TotalEstimate": 2,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:podzol",
+        "ResultTotal": 2
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:stone",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:stone",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:rail",
+    "TotalEstimate": 237,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:rail",
+        "ResultTotal": 237
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:warped_planks",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:warped_planks",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:polished_andesite",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:polished_andesite",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:acacia_log",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:acacia_log",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:powered_rail",
+    "TotalEstimate": 2005,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:powered_rail",
+        "ResultTotal": 2005
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:dirt",
+    "TotalEstimate": 3,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:dirt",
+        "ResultTotal": 3
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:iron_bars",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:iron_bars",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:stone_button",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:stone_button",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:trapped_chest",
+    "TotalEstimate": 2,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:trapped_chest",
+        "ResultTotal": 2
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:prismarine",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:prismarine",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:water_bucket",
+    "TotalEstimate": 1188,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:water_bucket",
+        "ResultTotal": 1188
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:crimson_stem",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:crimson_stem",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:cobblestone_wall",
+    "TotalEstimate": 252,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:cobblestone_wall",
+        "ResultTotal": 252
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:shroomlight",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:shroomlight",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:warped_nylium",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:warped_nylium",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:oak_planks",
+    "TotalEstimate": 5,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:crafting_table",
+        "ResultTotal": 1
+      },
+      {
+        "ResultItem": "minecraft:oak_planks",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:redstone",
+    "TotalEstimate": 2,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:redstone",
+        "ResultTotal": 1001
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:oak_fence_gate",
+    "TotalEstimate": 524,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:oak_fence_gate",
+        "ResultTotal": 524
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:nether_bricks",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:nether_bricks",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:mangrove_roots",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:mangrove_roots",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:bone_block",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:bone_block",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:deepslate",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:deepslate",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:jungle_planks",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:jungle_planks",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:dark_oak_planks",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:dark_oak_planks",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:snow",
+    "TotalEstimate": 25,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:snow",
+        "ResultTotal": 25
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:torch",
+    "TotalEstimate": 27,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:torch",
+        "ResultTotal": 27
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:white_stained_glass",
+    "TotalEstimate": 207,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:white_stained_glass",
+        "ResultTotal": 207
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:detector_rail",
+    "TotalEstimate": 499,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:detector_rail",
+        "ResultTotal": 499
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:crying_obsidian",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:crying_obsidian",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:soul_sand",
+    "TotalEstimate": 384,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:soul_sand",
+        "ResultTotal": 384
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:ladder",
+    "TotalEstimate": 19,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:ladder",
+        "ResultTotal": 19
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:chiseled_bookshelf",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:chiseled_bookshelf",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:blue_glazed_terracotta",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:blue_glazed_terracotta",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:stone_brick_stairs",
+    "TotalEstimate": 1435,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:stone_brick_stairs",
+        "ResultTotal": 1435
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:sticky_piston",
+    "TotalEstimate": 1191,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:sticky_piston",
+        "ResultTotal": 1191
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:stone_brick_slab",
+    "TotalEstimate": 1059,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:stone_brick_slab",
+        "ResultTotal": 1059
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:oak_log",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:oak_log",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:sculk",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:sculk",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:smooth_stone_slab",
+    "TotalEstimate": 275,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:smooth_stone_slab",
+        "ResultTotal": 275
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:obsidian",
+    "TotalEstimate": 123,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:obsidian",
+        "ResultTotal": 123
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:gray_stained_glass",
+    "TotalEstimate": 88,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:gray_stained_glass",
+        "ResultTotal": 88
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:end_rod",
+    "TotalEstimate": 37,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:end_rod",
+        "ResultTotal": 37
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:jukebox",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:jukebox",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:grass_block",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:grass_block",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:spruce_trapdoor",
+    "TotalEstimate": 40,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:spruce_trapdoor",
+        "ResultTotal": 40
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:mangrove_log",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:mangrove_log",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:jungle_log",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:jungle_log",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:glass",
+    "TotalEstimate": 6085,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:glass",
+        "ResultTotal": 6085
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:grindstone",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:grindstone",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:iron_door",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:iron_door",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:crimson_nylium",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:crimson_nylium",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:waxed_copper_block",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:waxed_copper_block",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:campfire",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:campfire",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:ender_chest",
+    "TotalEstimate": 2,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:ender_chest",
+        "ResultTotal": 2
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:andesite",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:andesite",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:target",
+    "TotalEstimate": 66,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:target",
+        "ResultTotal": 66
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:comparator",
+    "TotalEstimate": 807,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:comparator",
+        "ResultTotal": 807
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:redstone_torch",
+    "TotalEstimate": 1991,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:redstone_torch",
+        "ResultTotal": 1991
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:iron_trapdoor",
+    "TotalEstimate": 251,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:iron_trapdoor",
+        "ResultTotal": 251
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:netherrack",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:netherrack",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:tuff",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:tuff",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:cactus",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:cactus",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:glowstone",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:glowstone",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:brewing_stand",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:brewing_stand",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:jack_o_lantern",
+    "TotalEstimate": 275,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:jack_o_lantern",
+        "ResultTotal": 275
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:dispenser",
+    "TotalEstimate": 235,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:dispenser",
+        "ResultTotal": 235
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:ice",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:ice",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:birch_sapling",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:birch_sapling",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:scaffolding",
+    "TotalEstimate": 502,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:scaffolding",
+        "ResultTotal": 502
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:gold_block",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:gold_block",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:chain",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:chain",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:oak_trapdoor",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:oak_trapdoor",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:ochre_froglight",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:ochre_froglight",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:basalt",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:basalt",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:packed_ice",
+    "TotalEstimate": 429,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:packed_ice",
+        "ResultTotal": 429
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:gray_stained_glass_pane",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:gray_stained_glass_pane",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:dead_tube_coral_block",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:dead_tube_coral_block",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:piston",
+    "TotalEstimate": 435,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:piston",
+        "ResultTotal": 435
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:red_sand",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:red_sand",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:sculk_vein",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:sculk_vein",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:sand",
+    "TotalEstimate": 2,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:sand",
+        "ResultTotal": 2
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:stone_bricks",
+    "TotalEstimate": 5522,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:stone_bricks",
+        "ResultTotal": 5522
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:composter",
+    "TotalEstimate": 910,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:composter",
+        "ResultTotal": 910
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:deepslate_bricks",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:deepslate_bricks",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:cauldron",
+    "TotalEstimate": 254,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:cauldron",
+        "ResultTotal": 254
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:sandstone",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:sandstone",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:stone_brick_wall",
+    "TotalEstimate": 7,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:stone_brick_wall",
+        "ResultTotal": 7
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:oak_sign",
+    "TotalEstimate": 3,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:oak_sign",
+        "ResultTotal": 3
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:flower_pot",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:flower_pot",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:soul_lantern",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:soul_lantern",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:redstone_lamp",
+    "TotalEstimate": 221,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:redstone_lamp",
+        "ResultTotal": 221
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:honey_block",
+    "TotalEstimate": 14,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:honey_block",
+        "ResultTotal": 14
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:cobblestone",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:cobblestone",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:lantern",
+    "TotalEstimate": 2,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:lantern",
+        "ResultTotal": 2
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:hay_block",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:hay_block",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:coal_block",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:coal_block",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:emerald_block",
+    "TotalEstimate": 40,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:emerald_block",
+        "ResultTotal": 40
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:activator_rail",
+    "TotalEstimate": 59,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:activator_rail",
+        "ResultTotal": 59
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:lapis_block",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:lapis_block",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:muddy_mangrove_roots",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:muddy_mangrove_roots",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:gravel",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:gravel",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:birch_log",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:birch_log",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:coarse_dirt",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:coarse_dirt",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:honeycomb_block",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:honeycomb_block",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:tinted_glass",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:tinted_glass",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:sculk_catalyst",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:sculk_catalyst",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:verdant_froglight",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:verdant_froglight",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:soul_campfire",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:soul_campfire",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:chest",
+    "TotalEstimate": 2601,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:chest",
+        "ResultTotal": 2601
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:repeater",
+    "TotalEstimate": 302,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:repeater",
+        "ResultTotal": 302
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:moss_carpet",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:moss_carpet",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:cherry_planks",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:cherry_planks",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:observer",
+    "TotalEstimate": 2256,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:observer",
+        "ResultTotal": 2256
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:white_banner",
+    "TotalEstimate": 10,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:white_banner",
+        "ResultTotal": 10
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:granite",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:granite",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:birch_sign",
+    "TotalEstimate": 16,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:birch_sign",
+        "ResultTotal": 16
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:sea_lantern",
+    "TotalEstimate": 38,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:sea_lantern",
+        "ResultTotal": 38
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:black_stained_glass_pane",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:black_stained_glass_pane",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:bamboo_planks",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:bamboo_planks",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:iron_block",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:iron_block",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:hopper",
+    "TotalEstimate": 4258,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:hopper",
+        "ResultTotal": 4258
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:light_gray_stained_glass",
+    "TotalEstimate": 55,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:light_gray_stained_glass",
+        "ResultTotal": 55
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:lava_bucket",
+    "TotalEstimate": 254,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:lava_bucket",
+        "ResultTotal": 254
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:lever",
+    "TotalEstimate": 706,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:lever",
+        "ResultTotal": 706
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:crimson_planks",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:crimson_planks",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:barrel",
+    "TotalEstimate": 5,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:barrel",
+        "ResultTotal": 5
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:moss_block",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:moss_block",
+        "ResultTotal": 1
+      }
+    ]
+  },
+  {
+    "RawItem": "minecraft:soul_torch",
+    "TotalEstimate": 1,
+    "Steps": [],
+    "Results": [
+      {
+        "ResultItem": "minecraft:soul_torch",
+        "ResultTotal": 1
+      }
+    ]
+  }
+]

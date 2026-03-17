@@ -1,0 +1,57 @@
+{
+  "rawOverrides": [
+    "minecraft:stone",
+    "minecraft:iron_ingot",
+    "minecraft:gold_ingot",
+    "minecraft:iron_nugget",
+    "minecraft:gold_nugget",
+    "minecraft:glass_bottle",
+    "minecraft:grass_block",
+    "minecraft:podzol",
+    "minecraft:mycelium",
+    "minecraft:snow_block",
+    "minecraft:packed_ice",
+    "minecraft:blue_ice"
+  ],
+  "nonRawOverrides": [
+    "minecraft:copper_ingot"
+  ],
+  "rawTagBuckets": [
+    {
+      "tagId": "minecraft:logs",
+      "groupKey": "group:any_wood_source",
+      "displayName": "Any Wood Source",
+      "representativeItem": "minecraft:oak_log"
+    },
+    {
+      "tagId": "minecraft:crimson_stems",
+      "groupKey": "group:any_wood_source",
+      "displayName": "Any Wood Source",
+      "representativeItem": "minecraft:crimson_stem"
+    },
+    {
+      "tagId": "minecraft:warped_stems",
+      "groupKey": "group:any_wood_source",
+      "displayName": "Any Wood Source",
+      "representativeItem": "minecraft:warped_stem"
+    }
+  ],
+  "tagDisplayOverrides": {
+    "minecraft:planks": {
+      "displayName": "Any Planks",
+      "representativeItem": "minecraft:oak_planks"
+    },
+    "minecraft:logs": {
+      "displayName": "Any Log",
+      "representativeItem": "minecraft:oak_log"
+    },
+    "minecraft:crimson_stems": {
+      "displayName": "Any Crimson Stem",
+      "representativeItem": "minecraft:crimson_stem"
+    },
+    "minecraft:warped_stems": {
+      "displayName": "Any Warped Stem",
+      "representativeItem": "minecraft:warped_stem"
+    }
+  }
+}
