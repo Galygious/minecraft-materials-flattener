@@ -9,6 +9,7 @@ import {
 import { loadVersionData, loadVersionManifest } from "./lib/data/loadVersionData";
 import { expandMaterials } from "./lib/engine/expander";
 import {
+  type CollationMode,
   summarizeAggregatePacking,
   summarizeEntryPacking,
 } from "./lib/engine/packing";
@@ -38,6 +39,13 @@ const emptyParsed: ParsedInput = {
   issues: [],
   schemaLabel: "empty",
   normalizedPreview: "[]\n",
+};
+
+const collationLabels: Record<CollationMode, string> = {
+  stacks: "Stacks",
+  shulkers: "Shulkers",
+  chests: "Chests",
+  doubleChests: "Double Chests",
 };
 
 function assetUrl(version: string, relativePath: string) {
@@ -99,7 +107,7 @@ function TraceTree({
         <span className="trace-title">{node.displayName}</span>
         <span className="trace-meta">
           {numberFormat.format(node.requested)} required
-          {node.chosenRecipeId ? ` · ${node.chosenRecipeId}` : ""}
+          {node.chosenRecipeId ? ` - ${node.chosenRecipeId}` : ""}
         </span>
       </summary>
       {node.warnings.length > 0 ? (
@@ -118,7 +126,7 @@ function TraceTree({
               key={`${node.key}-${alternative.recipeId}`}
               className={alternative.selected ? "trace-chip selected" : "trace-chip"}
             >
-              {alternative.recipeId} · {alternative.station} · raw {alternative.totalRawUnits}
+              {alternative.recipeId} - {alternative.station} - raw {alternative.totalRawUnits}
             </span>
           ))}
         </div>
@@ -126,9 +134,12 @@ function TraceTree({
       {node.children.length > 0 ? (
         <div className="trace-children">
           {node.children.map((child) => (
-            <div key={`${node.key}-${child.ingredientKey}-${child.required}`} className="trace-child">
+            <div
+              key={`${node.key}-${child.ingredientKey}-${child.required}`}
+              className="trace-child"
+            >
               <div className="trace-child-label">
-                {child.ingredientDisplayName} × {numberFormat.format(child.required)}
+                {child.ingredientDisplayName} x {numberFormat.format(child.required)}
               </div>
               <TraceTree node={child.node} depth={depth + 1} />
             </div>
@@ -149,6 +160,7 @@ export default function App() {
   const [parsedInput, setParsedInput] = useState<ParsedInput>(emptyParsed);
   const [expansion, setExpansion] = useState<ExpansionResult | null>(null);
   const [inventorySlots, setInventorySlots] = useState(36);
+  const [collationMode, setCollationMode] = useState<CollationMode>("shulkers");
   const [search, setSearch] = useState("");
   const [sortBy, setSortBy] = useState("quantity");
   const [showBreakdown, setShowBreakdown] = useState(true);
@@ -302,6 +314,7 @@ export default function App() {
     (sum, item) => sum + item.quantity,
     0,
   );
+  const selectedCollationLabel = collationLabels[collationMode];
 
   return (
     <div className="app-shell">
@@ -338,6 +351,19 @@ export default function App() {
               onChange={(event) => setInventorySlots(Number(event.target.value) || 36)}
             />
           </label>
+          <label className="field">
+            <span>Collate By</span>
+            <select
+              value={collationMode}
+              onChange={(event) => setCollationMode(event.target.value as CollationMode)}
+            >
+              {Object.entries(collationLabels).map(([value, label]) => (
+                <option key={value} value={value}>
+                  {label}
+                </option>
+              ))}
+            </select>
+          </label>
           <div className="status-grid">
             <div className="status-card">
               <span>Items</span>
@@ -357,7 +383,7 @@ export default function App() {
 
       {globalError ? <div className="callout error">{globalError}</div> : null}
       {loadingVersionData ? (
-        <div className="callout info">Loading {selectedVersion} data…</div>
+        <div className="callout info">Loading {selectedVersion} data...</div>
       ) : null}
 
       <main className="layout">
@@ -505,6 +531,10 @@ export default function App() {
                 <strong>{numberFormat.format(aggregatePacking.totalStacks)}</strong>
               </div>
               <div className="summary-card">
+                <span>Collation mode</span>
+                <strong>{selectedCollationLabel}</strong>
+              </div>
+              <div className="summary-card">
                 <span>Dedicated shulkers</span>
                 <strong>{numberFormat.format(aggregatePacking.totalShulkers)}</strong>
               </div>
@@ -542,9 +572,10 @@ export default function App() {
                 <tr>
                   <th />
                   <th>Material</th>
-                  <th>Quantity</th>
+                  <th>Items</th>
+                  <th>Packed</th>
                   <th>Stack Size</th>
-                  <th>Stacks</th>
+                  <th>Occupied Stacks</th>
                   <th>Shulkers</th>
                   <th>Chests</th>
                   <th>Double Chests</th>
@@ -566,6 +597,7 @@ export default function App() {
                         <div className="item-id">{entry.id}</div>
                       </td>
                       <td>{numberFormat.format(entry.quantity)}</td>
+                      <td>{packing.collations[collationMode].display}</td>
                       <td>{numberFormat.format(stackSize)}</td>
                       <td>{numberFormat.format(packing.stacks)}</td>
                       <td>{numberFormat.format(packing.shulkers)}</td>
@@ -575,7 +607,7 @@ export default function App() {
                   ))
                 ) : (
                   <tr>
-                    <td colSpan={8} className="empty-state">
+                    <td colSpan={9} className="empty-state">
                       Paste or load JSON to see raw-material results.
                     </td>
                   </tr>

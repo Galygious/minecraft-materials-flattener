@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { expandMaterials } from "../src/lib/engine/expander";
 import {
+  formatCollatedQuantity,
   summarizeAggregatePacking,
   summarizeEntryPacking,
 } from "../src/lib/engine/packing";
@@ -317,5 +318,15 @@ describe("expansion engine", () => {
     expect(cobblePacking.shulkers).toBe(2);
     expect(ironPacking.shulkers).toBe(1);
     expect(aggregate.totalShulkers).toBe(3);
+  });
+
+  it("formats collated quantities with stack and item remainders", () => {
+    expect(formatCollatedQuantity(140, 64, "shulkers").display).toBe("2 stacks + 12");
+    expect(formatCollatedQuantity(1800, 64, "shulkers").display).toBe(
+      "1 shulker + 1 stack + 8",
+    );
+    expect(formatCollatedQuantity(140, 64, "doubleChests").display).toBe(
+      "2 stacks + 12",
+    );
   });
 });
